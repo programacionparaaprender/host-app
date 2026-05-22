@@ -4,6 +4,13 @@ This project was generated using [Angular CLI](https://github.com/angular/angula
 
 ## Development server
 
+###
+>- cd host-app
+>- ng new host-app --style scss --routing --ssr false
+>- ng add @angular-architects/native-federation --project host-app --port 4200 --type dynamic-host
+>- ng add @angular-architects/native-federation --project host-app --port 4200 --type host
+
+
 To start a local development server, run:
 
 ```bash
