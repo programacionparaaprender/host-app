@@ -4,6 +4,15 @@ This project was generated using [Angular CLI](https://github.com/angular/angula
 
 ## Development server
 
+### agregado para que funcione
+>- "esbuild": {
+					"builder": "@angular/build:application",
+					"options": {
+						"outputPath": {
+							"base": "dist/mfe-ventas",
+							"browser": ""
+						},
+
 ###
 >- cd host-app
 >- ng new host-app --style scss --routing --ssr false

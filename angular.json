@@ -47,6 +47,10 @@
 				"esbuild": {
 					"builder": "@angular/build:application",
 					"options": {
+						"outputPath": {
+							"base": "dist/host-app",
+							"browser": ""
+						},
 						"browser": "src/main.ts",
 						"tsConfig": "tsconfig.app.json",
 						"inlineStyleLanguage": "scss",
